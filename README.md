@@ -19,8 +19,8 @@ requirements.txt
 
 Zip the folder (with `SKILL.md` at the top level) and add it to Claude as a custom skill. Then ask for a guide in plain words, for example:
 
-- "Build a broadcast guide for Mayville vs. Poynette girls basketball."
-- "I need a hockey one for Waupun vs. West Bend."
+- "Build a broadcast guide for ____ vs. _____ girls basketball."
+- "I need a hockey one for ______ vs. ______."
 - "I'm doing color tonight, make it color-friendly."
 
 Paste stat sheets and rosters when you have them. The skill researches the rest, flags anything it can't confirm on a "Verify before air" page, and never fills in pronunciations.
